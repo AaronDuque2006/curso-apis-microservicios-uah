@@ -6,7 +6,7 @@ exige un uso eficiente de bucles for y acumuladores lógicos para procesar todos
 posibles divisores.
 Pista: Necesitas una variable "acumuladora" que empiece en 0. Usa un for i in range(1,
 numero):. Si numero % i == 0, significa que i es un divisor, así que lo sumas a tu
-acumulador. Al final del bucle, comprueba si la suma == numero.
+acumulador. Al final del bucle, comprueba si la suma == numero
 '''
 
 def es_numero_perfecto(numero: int) -> bool:
