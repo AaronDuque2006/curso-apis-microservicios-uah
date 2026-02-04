@@ -17,6 +17,7 @@ def es_numero_perfecto(numero: int) -> bool:
     return acumulador == numero
 
 numero = int(input('Ingrese un número entero positivo: '))
+
 if es_numero_perfecto(numero):
     print(f'{numero} es un número perfecto')
 else:
